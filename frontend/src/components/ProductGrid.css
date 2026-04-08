@@ -1,0 +1,138 @@
+/* Container principal - A base de tudo */
+.card-produto-tech {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /* Transição suave para um efeito de profundidade profissional */
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    background-color: #fff;
+    border-radius: 24px !important;
+    /* Borda quase invisível para dar aquela definição elegante */
+    border: 1px solid rgba(0,0,0,0.05) !important; 
+}
+
+/* Efeito de Elevação - Faz o produto "saltar" ao passar o mouse */
+.card-produto-tech:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08) !important;
+    border-color: rgba(13, 110, 253, 0.2) !important;
+}
+
+/* Área da Imagem - Onde o produto brilha */
+.img-container {
+    position: relative;
+    /* Gradiente leve para criar um ambiente tridimensional */
+    background: linear-gradient(145deg, #f8f9fa 0%, #f1f3f5 100%);
+    border-radius: 24px 24px 0 0;
+    overflow: hidden;
+    height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-container img {
+    max-height: 180px; 
+    max-width: 85%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+    /* Remove sombras e fundos brancos residuais das fotos */
+    mix-blend-mode: multiply; 
+}
+
+/* Zoom sutil no produto quando o usuário demonstra interesse */
+.card-produto-tech:hover .img-container img {
+    transform: scale(1.08); 
+}
+
+/* Corpo do Card - Organização interna */
+.card-produto-tech .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 1.75rem !important;
+    /* Garante que o conteúdo use todo o espaço vertical disponível */
+    flex-grow: 1; 
+}
+
+/* Título - Peso visual para leitura rápida */
+.card-produto-tech .card-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #1a1a1a;
+    margin-bottom: 0.75rem;
+    /* Truque de CSS para limitar o texto a 2 linhas e não quebrar o layout */
+    display: -webkit-box;
+    -webkit-line-clamp: 2; 
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 3rem; 
+}
+
+/* Espaçador inteligente */
+.desc-container {
+    /* Empurra o que estiver abaixo para o final do card */
+    flex-grow: 1; 
+    margin-bottom: 1rem;
+}
+
+/* Descrição - Tom de cinza confortável para leitura */
+.text-muted.small {
+    color: #6c757d !important;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* Rodapé do Card - Alinhamento perfeito dos preços */
+.footer-card {
+    /* O segredo para manter todos os botões e preços alinhados horizontalmente */
+    margin-top: auto; 
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(0,0,0,0.06);
+}
+
+.price-text {
+    font-size: 1.4rem;
+    color: #1a1a1a;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.price-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: #adb5bd;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    display: block;
+}
+
+/* Botão de Compra - Estilo "Pill" moderno e clicável */
+.btn-add-cart {
+    background-color: #0d6efd;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 700;
+    border-radius: 12px !important;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.15);
+}
+
+.btn-add-cart:hover {
+    background-color: #0056b3;
+    box-shadow: 0 6px 15px rgba(13, 110, 253, 0.25);
+    transform: scale(1.02);
+}
+
+/* Badge flutuante - Destaque para novidades */
+.badge-novo {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #1a1a1a !important; 
+    font-size: 0.65rem;
+    font-weight: 800;
+    padding: 6px 12px;
+    letter-spacing: 1px;
+    z-index: 2;
+}

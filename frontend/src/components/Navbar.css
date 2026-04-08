@@ -1,0 +1,43 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: #1f1f1f;
+  color: #fff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.navLinks button {
+  background: none;
+  border: none;
+  color: #fff;
+  margin-left: 16px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.navLinks button:hover {
+  color: #ff6b6b;
+}
+
+.cartButton {
+  font-size: 16px;
+  padding: 6px 12px;
+  background-color: #ff6b6b;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.cartButton:hover {
+  background-color: #ff4757;
+  transform: scale(1.05);
+}

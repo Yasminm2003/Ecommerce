@@ -1,0 +1,77 @@
+/* src/pages/Success.css */
+
+.success-wrapper {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f4f7f6; /* Fundo levemente acinzentado para destacar o card */
+  padding: 20px;
+}
+
+.success-card {
+  width: 100%;
+  max-width: 380px; /* Bem mais compacto agora */
+  border-radius: 20px !important;
+  text-align: center;
+  padding: 2rem !important;
+  border: none !important;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08) !important;
+}
+
+.success-icon-animation {
+  font-size: 3rem; /* Tamanho do ícone reduzido */
+  margin-bottom: 0.5rem;
+  display: inline-block;
+  animation: bounce 2s infinite;
+}
+
+.success-card h2 {
+  font-size: 1.5rem; /* Título mais equilibrado */
+  color: #2d3436;
+}
+
+.success-card p {
+  font-size: 0.9rem; /* Fonte do texto reduzida */
+  line-height: 1.4;
+}
+
+/* Estilo de Recibo para o Número do Pedido */
+.pedido-badge {
+  background-color: #fcfcfc;
+  border: 1.5px dashed #dfe6e9; /* Estilo recibo */
+  padding: 1rem;
+  border-radius: 12px;
+  margin: 1.5rem 0;
+}
+
+.pedido-numero {
+  display: block;
+  font-size: 2rem; /* Reduzido de 2.5rem para 2rem */
+  font-weight: 800;
+  color: #0984e3; /* Azul mais vibrante */
+  letter-spacing: -0.5px;
+}
+
+/* Botão Compacto */
+.btn-voltar-compacto {
+  background-color: #0984e3;
+  border: none;
+  font-size: 0.9rem !important; /* Fonte menor no botão */
+  font-weight: 700;
+  padding: 12px 0 !important;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn-voltar-compacto:hover {
+  background-color: #074da1;
+  transform: translateY(-2px);
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+  40% {transform: translateY(-10px);}
+  60% {transform: translateY(-5px);}
+}

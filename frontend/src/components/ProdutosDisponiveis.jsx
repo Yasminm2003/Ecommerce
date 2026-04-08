@@ -1,0 +1,1 @@
+<Route path="/produtos" element={<ProdutosDisponiveis />} />
