@@ -51,7 +51,7 @@ Abra um terminal na pasta raiz do projeto:
 
 ```bash
 # Entrar na pasta do projeto
-cd ecommerce-api
+cd ecommerce
 
 # Instalar dependências do PHP
 composer install
@@ -68,7 +68,7 @@ Abra um segundo terminal e navegue até a pasta do frontend:
 
 Bash
 # Navegar até a pasta do frontend
-cd ecommerce-api/frontend
+cd ecommerce/frontend
 
 # Instalar dependências do Node
 npm install
