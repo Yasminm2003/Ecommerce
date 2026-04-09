@@ -11,6 +11,7 @@ export default function Admin() {
   const [produtos, setProdutos] = useState([]);
   const [busca, setBusca] = useState("");
   const [loading, setLoading] = useState(true);
+  // eslint-disable-next-line no-unused-vars
   const [error, setError] = useState(null);
   
   const [showModal, setShowModal] = useState(false);

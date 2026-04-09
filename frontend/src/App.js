@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { Routes, Route } from "react-router-dom";
 
-import Products from "./Products";
 import Checkout from "./components/Checkout";
 import Login from "./components/Login";
 import Menu from "./components/Menu";
@@ -37,14 +36,6 @@ function App() {
       const existe = prev.find(p => p.id === produto.id);
       if (existe) return prev.map(p => p.id === produto.id ? { ...p, qty: (p.qty || 1) + 1 } : p);
       return [...prev, { ...produto, qty: 1 }];
-    });
-  };
-
-  const removeFromCart = (id) => {
-    setCart(prev => {
-      const existe = prev.find(p => p.id === id);
-      if (existe && existe.qty > 1) return prev.map(p => p.id === id ? { ...p, qty: p.qty - 1 } : p);
-      return prev.filter(p => p.id !== id);
     });
   };
 
